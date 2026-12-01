@@ -4,10 +4,10 @@ second=input("enter second number:")
 num1=int(first)
 num2=int(second)
 
-result=num1+num2
-result2=num1-num2
+sum_result=num1+num2
+sub_result=num1-num2mu
+mul_result=num1*num2
 
-result3=num1*num2
-print("Sum: ", result)
-print("Diff: ", result2)
-print("Multi: ", result3)
+print("Sum: ", sum_result)
+print("Diff: ", sub_result)
+print("Product: ", mul_result)
